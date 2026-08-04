@@ -1,3 +1,24 @@
+# Vapor Linux System Monitoring & Performance Analysis Lab
+
+## Project Overview
+
+This project demonstrates Linux system monitoring and performance analysis using an Azure Ubuntu virtual machine.
+
+The objective was to simulate a production server monitoring environment for **Vapor Technologies**, where system administrators use native Linux monitoring tools to analyze CPU utilization, memory consumption, disk performance, network activity, and running processes.
+
+The lab covers essential Linux performance monitoring commands including:
+
+- `top` - Real-time process and CPU monitoring
+- `vmstat` - Virtual memory and system performance statistics
+- `free` - Memory and swap utilization analysis
+- `iostat` - CPU and disk I/O performance monitoring
+- `netstat` - Network connections and port analysis
+- `iotop` - Disk I/O monitoring by processes
+- `htop` - Interactive process monitoring
+- `atop` - Advanced system performance monitoring
+
+This hands-on experiment demonstrates practical Linux administration skills used in cloud infrastructure, DevOps, and system operations environments.
+
 ## Screenshots
 
 ### 1. top Command
