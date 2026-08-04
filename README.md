@@ -1,4 +1,4 @@
-# Vapor Linux System Monitoring & Performance Analysis Lab
+# Vapor Linux System Monitoring & Performance Analysis
 
 ## Project Overview
 
